@@ -1,0 +1,46 @@
+li {
+    list-style: none;
+}
+
+a:link {
+    color: blue; /*COR DO LINK ANTES DE ACESSADO*/
+    text-decoration: none; /*RETIRA O SUBLINHADO DO LINK*/
+}
+
+a:visited {
+    color: red; /*cOR DO LINK DEPOIS QUE FOI ACESSADO*/
+}
+
+a:active {
+    background-color: yellow; 
+}
+
+a:hover {
+    color: orange; /*COR DA LETRA QUANDO PASSA O MAUSE EM CIMA DO LINK*/
+    font-style: italic; /*ESTILO QUE A LETRA FICA QUANDO PASSA O MOUSE EM CIMA*/
+    background-color: blue; /*COR QUE PARECE NO LINK QUANDO O MOUSE PASSA EM CIMA*/
+}
+
+a.carro {
+    color: #FFBB00;
+}
+
+a.moto {
+    color: #FF0000;
+}
+
+#c1 {
+    color: blue;
+}
+
+#c2 {
+    color: red;
+}
+
+#s1 {
+    color: yellow;
+}
+
+#s2 {
+    color: green;
+}
